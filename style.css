@@ -1,0 +1,25 @@
+
+body {
+  background-color: #fceaea;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  font-family: 'Brush Script MT', cursive;
+  color: #000;
+  text-shadow: 2px 2px #ff6600;
+}
+
+.table th, .table td {
+  vertical-align: middle;
+}
+
+.btn-danger {
+  background-color: #d9534f;
+  border: none;
+}
+
+.btn-success {
+  background-color: #5cb85c;
+  border: none;
+}
